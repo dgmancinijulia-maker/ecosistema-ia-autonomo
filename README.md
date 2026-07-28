@@ -1,1 +1,12 @@
-# ecosistema-ia-autonomo
+# Ecosistema de Automatización Comercial con IA
+
+Ecosistema desarrollado en n8n con IA (Google Gemini), base de datos en Airtable, resiliencia y validación Human-in-the-Loop.
+
+## 🔗 Enlaces Obligatorios
+* **Base de Datos (Airtable - Modo Lectura):** https://airtable.com/invite/l?inviteId=invL2pQW9puAuud5V&inviteToken=394a8784b377abe3b3413bfb606689ab555f2cce70099b97e42b6bcde72e2097&utm_medium=email&utm_source=product_team&utm_content=transactional-alerts
+* **Video Demo (3 min):** https://www.loom.com/share/6400ff4c44cd470f91f277818bcf74d1
+
+## 📂 Contenido de la Entrega
+* **Documentación:** `Arquitectura_Ecosistema_IA.pdf`
+* **Flujo n8n:** `My workflow (1)` (Archivo JSON)
+* **Evidencias:** Carpeta con las 5 capturas de pantalla del flujo y Airtable.

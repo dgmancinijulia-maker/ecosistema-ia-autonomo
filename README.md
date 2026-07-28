@@ -10,3 +10,4 @@ Ecosistema desarrollado en n8n con IA (Google Gemini), base de datos en Airtable
 * **Documentación:** `Arquitectura_Ecosistema_IA.pdf`
 * **Flujo n8n:** `My workflow (1)` (Archivo JSON)
 * **Evidencias:** Carpeta con las 5 capturas de pantalla del flujo y Airtable.
+Lógica del Caso de Uso: Este ecosistema automatiza la atención comercial de un negocio. Cuando un cliente envía una consulta, el sistema la procesa mediante un nodo disparador en n8n, evalúa el mensaje utilizando IA (Google Gemini) para clasificar al usuario (por ejemplo, detectando si es un cliente VIP), y almacena los datos de forma estructurada en Airtable. Además, cuenta con un mecanismo de validación humana (Human-in-the-Loop) antes de emitir la respuesta final.
